@@ -1,0 +1,22 @@
+Cart = []
+while True:
+ Item = input("Enter an item to add to your cart (or type 'done' to finish): ")
+ if Item == "done":
+    break
+ else:
+  Cart.append(Item)
+
+def calculate_bill():
+    for i in Cart:
+        print(i)
+
+    if len(Cart) >= 5:
+        print("You are eligible for a discount")
+    else:
+        print("Add more items")
+
+calculate_bill()
+
+
+ 
+
